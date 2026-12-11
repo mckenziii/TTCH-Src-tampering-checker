@@ -1,0 +1,2 @@
+credit=TTCH Src by Synfulfox__ and Vertxxy
+license=PolyForm Noncommercial 1.0.0: free to use and change, not to sell
